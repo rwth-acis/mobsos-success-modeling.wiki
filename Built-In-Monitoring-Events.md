@@ -9,6 +9,7 @@ There is a list of events which are logged automatically:
 #### 7. Service Events
 #### 8. HTTP Connector Events
 
+
 #### 1. Node Events
 * NODE CREATED
 * NODE SHUTDOWN
@@ -16,7 +17,7 @@ There is a list of events which are logged automatically:
 * NEW NODE NOTICE
 * NODE ERROR
 
-2. Agent Search Events
+#### 2. Agent Search Events
 
 * AGENT SEARCH STARTED
 * AGENT SEARCH RECEIVED
@@ -24,3 +25,13 @@ There is a list of events which are logged automatically:
 * AGENT SEARCH ANSWER RECEIVED
 * AGENT SEARCH FINISHED
 * AGENT SEARCH FAILED
+
+#### 3. Artifact Events
+* ARTIFACT ADDED
+* ARTIFACT UPDATED
+* ARTIFACT FETCH STARTED
+* ARTIFACT RECEIVED
+* ARTIFACT FETCH FAILED
+* ARTIFACT NOTIFICATION
+* ARTIFACT UPLOAD FAILED
+* ARTIFACT OVERWRITE FAILED
