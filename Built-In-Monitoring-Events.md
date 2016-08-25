@@ -1,16 +1,6 @@
 There is a list of events which are logged automatically:
 
 #### 1. Node Events
-#### 2. Agent Search Events
-#### 3. Artifact Events
-#### 4. Agent Modification & Creation Events
-#### 5. Message Events
-#### 6. Pastry Topic Events
-#### 7. Service Events
-#### 8. HTTP Connector Events
-
-
-#### 1. Node Events
 * NODE CREATED
 * NODE SHUTDOWN
 * NODE STATUS CHANGE
@@ -18,7 +8,6 @@ There is a list of events which are logged automatically:
 * NODE ERROR
 
 #### 2. Agent Search Events
-
 * AGENT SEARCH STARTED
 * AGENT SEARCH RECEIVED
 * AGENT SEARCH ANSWER SENT
@@ -35,3 +24,37 @@ There is a list of events which are logged automatically:
 * ARTIFACT NOTIFICATION
 * ARTIFACT UPLOAD FAILED
 * ARTIFACT OVERWRITE FAILED
+
+#### 4. Agent Modification & Creation Events
+* AGENT REGISTERED
+* Agent Modification & Creation Events
+* AGENT UNLOCKED
+* AGENT UNLOCK FAILED
+* AGENT CREATED
+* AGENT REMOVED
+* AGENT UPLOAD STARTED
+* AGENT UPLOAD SUCCESS
+* AGENT UPLOAD FAILED
+* AGENT GET STARTED
+* AGENT GET SUCCESS
+* AGENT GET FAILED
+* AGENT LOAD FAILED
+
+#### 5. Message Events
+* MESSAGE RECEIVED
+* MESSAGE RECEIVED ANSWER
+* MESSAGE SENDING
+* MESSAGE FORWARDING
+* MESSAGE FAILED
+* MESSAGE RECEIVED UNKNOWN
+* RESPONSE SENDING
+* RESPONSE FAILED
+
+#### 6. Pastry Topic Events
+* PASTRY NEW TOPIC CHILD 
+* PASTRY REMOVED TOPIC CHILD
+* PASTRY TOPIC SUBSCRIPTION FAILED 
+* PASTRY TOPIC SUBSCRIPTION SUCCESS
+
+#### 7. Service Events
+#### 8. HTTP Connector Events
