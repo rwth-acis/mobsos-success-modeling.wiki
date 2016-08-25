@@ -1,8 +1,7 @@
 There is a list of events which are logged automatically:
 
-**1. Node Events**
-
-**2. Agent Search Events**
+**1. Node Events
+2. Agent Search Events**
 **3. Artifact Events**
 **4. Agent Modification & Creation Events**
 **5. Message Events**
