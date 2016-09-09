@@ -85,7 +85,7 @@ Currently there are three different visualization types:
 * KPI
 
 ### 2.3.2 Value
-A value measure is a query that returns exactly one value as the result of the measure. Listing 1 shows an example definition of a value measure.
+A value measure is a query that returns exactly one value as the result of the measure. 
 
 Example:
 ```xml
