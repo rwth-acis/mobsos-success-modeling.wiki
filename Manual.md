@@ -85,7 +85,61 @@ Currently there are three different visualization types:
 * KPI
 
 ### 2.3.2 Value
+A value measure is a query that returns exactly one value as the result of the measure. Listing 1 shows an example definition of a value measure.
+
+Example:
+```xml
+<measure name="Service Registrations">
+    <query name="RegisteredServices">
+        SELECT COUNT(*) FROM LAS2PEERMON.MESSAGE WHERE EVENT = ’AGENT_REGISTERED’ AND
+            REMARKS=’ServiceAgent’ AND SOURCE_NODE = ’$NODE$’
+    </query>
+    <visualization type="Value"/>
+</measure>
+```
 
 ### 2.3.3 Chart
+A chart measure contains a query and additional visualization information to visualize the queries result as a Google Chart. Currently, the Provision Service supports Bar Charts, Line Charts, Pie Charts, Radar Charts and Annotated Timeline Charts. When formulating a measure, the developer has to take care that the result of the query pro- vides valid input data for the chosen chart.
 
-### 2.3.4 KPI 
+Example:
+```xml
+<measure name="Created Public Chatrooms">
+    <query name="PublicChatrooms">
+        SELECT TIME_STAMP AS Time,
+        COUNT(*) AS "Public Chatrooms" FROM LAS2PEERMON.MESSAGE WHERE
+        EVENT = ’SERVICE_CUSTOM_MESSAGE_4’
+        AND SOURCE_AGENT = ’$SERVICE$’
+        GROUP BY Time
+    </query>
+    <visualization type="Chart">
+        <chartType>BarChart</chartType>
+        <nodeId>PublicChatroomsChart</nodeId>
+        <title>Created Public Chatrooms</title>
+        <height>300</height>
+        <width>100%</width>
+    </visualization>
+</measure>
+```
+
+
+### 2.3.4 KPI - Key Performance Indicator
+A KPI measure contains an arbitrary number of queries and information on how to calculate the KPI.
+
+Example: 
+```xml
+<measure name="Successful Agent Uploads Ratio">
+    <query name="AgentUploadStarted">
+        SELECT COUNT(*) FROM LAS2PEERMON.MESSAGE WHERE EVENT = ’AGENT_UPLOAD_STARTED’ AND
+            SOURCE_NODE = ’$NODE$’
+    </query>
+    <query name="AgentUploadSuccess">
+        SELECT COUNT(*) FROM LAS2PEERMON.MESSAGE WHERE EVENT = ’AGENT_UPLOAD_SUCCESS’ AND
+            SOURCE_NODE = ’$NODE$’
+    </query>
+    <visualization type="KPI">
+    <operand name="AgentUploadSuccess" index="0"/>
+        <operator name="/" index="1"/>
+        <operand name="AgentUploadStarted" index="2"/>
+    </visualization>
+</measure>
+```
