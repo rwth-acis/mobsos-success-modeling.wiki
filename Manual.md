@@ -9,7 +9,7 @@ There are a few requirements for running the MobSOS Success Modeling service:
 * las2peer node (with a [service](https://github.com/rwth-acis/las2peer-Template-Project))
 
 # 2. Evaluate Monitored Data
-The collected data by the MobSOS Data Processing can be evaluated by a success model. A success model contains of six different dimensions:
+The collected data by the MobSOS Data Processing can be evaluated by a success model. A success model consists of six different dimensions:
 
 1. **System Quality**
 2. **Information Quality**
