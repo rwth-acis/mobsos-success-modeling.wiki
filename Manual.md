@@ -7,6 +7,7 @@ There are a few requirements for running the MobSOS Success Modeling service:
 
 * Running setup of the [MobSOS Data Processing](https://github.com/rwth-acis/mobsos-data-processing)
 * las2peer node (with a [service](https://github.com/rwth-acis/las2peer-Template-Project))
+* [Optional] [Enable login via OpenID Connect](https://github.com/rwth-acis/mobsos-success-modeling/wiki/OpenID-Connect)
 
 # 2. Evaluate Monitored Data
 The collected data by the MobSOS Data Processing can be evaluated by a success model. A success model consists of six different dimensions:
