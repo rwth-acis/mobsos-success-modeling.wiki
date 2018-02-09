@@ -5,7 +5,8 @@ In this manual, we describe how to get started with MobSOS Success Modeling. You
 # 1. Get Started
 There are a few requirements for running the MobSOS Success Modeling service:
 
-* Running setup of the [MobSOS Data Processing](https://github.com/rwth-acis/mobsos-data-processing)
+* Running setup of the [MobSOS Data Processing](https://github.com/rwth-acis/mobsos-data-processing).  
+**Note:** If your Web connector is running at a location other than [http://localhost:8080/](http://localhost:8080/), adjust the URLs accordingly throughout the files in the frontend folder.
 * las2peer node (with a [service](https://github.com/rwth-acis/las2peer-Template-Project))
 * [Optional] [Enable login via OpenID Connect](https://github.com/rwth-acis/mobsos-success-modeling/wiki/OpenID-Connect)
 
